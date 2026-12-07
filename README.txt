@@ -5,8 +5,8 @@ Static HTML site. Import the GitHub repository into Vercel. Framework Preset: Ot
 
 ADD THESE IMAGE FILES TO assets/
 - glasses-on-stacked-books.jpg: close still-life of reading glasses on stacked books, black, cream and gold.
-- black-gold-workspace.jpg: elegant workspace still life with black and gold pens, books and a cup.
-- coffee-pens-and-notebook.jpg: close still-life of a cup, pens and open notebook, black and gold accents.
+- black-gold-workspace.webp: elegant workspace still life with black and gold pens, books and a cup.
+- coffee-pens-and-notebook.webp: close still-life of a cup, pens and open notebook, black and gold accents.
 No mountains, people or digital posters.
 
 ADD THIS FONT FILE TO assets/
