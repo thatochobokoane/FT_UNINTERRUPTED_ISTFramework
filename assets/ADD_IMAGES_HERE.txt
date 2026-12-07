@@ -1,0 +1,5 @@
+Add the following image files to this folder using these exact names:
+- glasses-on-stacked-books.jpg
+- black-gold-workspace.jpg
+- coffee-pens-and-notebook.jpg
+The website code already refers to these filenames. Use still-life images in black, cream and gold.
